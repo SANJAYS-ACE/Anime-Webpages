@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Trending Anime – Anime Everywhere</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #121212; color: #fff;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    header {
+      background: #1f1f1f; padding: 15px 20px;
+      border-bottom: 1px solid #333;
+    }
+    .header-inner {
+      max-width: 1200px; margin: auto;
+      display: flex; align-items: center;
+      justify-content: flex-start; gap: 20px;
+    }
+    .home-button {
+      background: #e50914; padding: 8px 10px;
+      border-radius: 5px; display: flex;
+      align-items: center; justify-content: center;
+      transition: background .3s ease;
+    }
+    .home-button:hover { background: #ff1a25; }
+    .home-button img { width: 20px; height: 20px; filter: brightness(0) invert(1); }
+    .logo { display: flex; align-items: center; gap: 10px; }
+    .logo img { width: 40px; height: 40px; }
+    .logo span { font-size: 1.5rem; font-weight: bold; }
+    .intro {
+      max-width: 1200px; margin: 30px auto 20px;
+      padding: 0 20px; text-align: center;
+    }
+    .intro h1 { font-size: 2rem; color: #e50914; margin-bottom: 10px; }
+    .intro p { color: #ccc; font-size: 1.05rem; }
+    .section-title {
+      max-width: 1200px; margin: 40px auto 10px;
+      padding: 0 20px; font-size: 1.5rem;
+      color: #e50914; border-left: 4px solid #e50914;
+      padding-left: 10px;
+    }
+    .section-desc {
+      max-width: 1200px; margin: 5px auto 20px;
+      padding: 0 20px; color: #aaa; font-size: .95rem;
+    }
+    .anime-grid {
+      max-width: 1200px; margin: 0 auto 40px;
+      padding: 0 20px; display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px,1fr));
+      gap: 24px;
+    }
+    .anime-card {
+      background: #1f1f1f; border-radius: 6px;
+      overflow: hidden; position: relative;
+      cursor: pointer;
+      transition: transform .3s ease, box-shadow .3s ease;
+      height: 360px;
+    }
+    .anime-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(229,9,20,0.5);
+    }
+    .anime-card img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+    }
+    .anime-card .info {
+      position: absolute; bottom: 0;
+      width: 100%; background: rgba(0,0,0,0.7);
+      padding: 8px; text-align: center;
+    }
+    .anime-card .info h3 {
+      font-size: 1rem; margin-bottom: 4px;
+      transition: color .3s ease;
+    }
+    .anime-card:hover .info h3 { color: #e50914; }
+    .anime-card .info .rating {
+      color: #ccc; font-size: .9rem;
+    }
+    footer {
+      background: #1f1f1f; text-align: center;
+      padding: 16px; color: #aaa; border-top: 1px solid #333;
+    }
+    @media(max-width:768px) {
+      .header-inner {
+        flex-direction: column; align-items: flex-start;
+        gap: 10px;
+      }
+      .anime-card { height: 310px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a class="home-button" href="index1.html" title="Back to Home">
+        <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
+      </a>
+      <div class="logo">
+        <img src="https://i.pinimg.com/originals/33/6f/2b/336f2b04aa7c3f2e2ae37a2eccd7559a.jpg" alt="Logo">
+        <span>Anime Everywhere</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro">
+    <h1>Explore What's Trending</h1>
+    <p>Discover the hottest anime titles that fans are watching right now. Stay updated on daily, weekly, and all-time favorites.</p>
+  </section>
+
+  <div class="section-title">🔥 Daily Trending</div>
+  <div class="section-desc">Top titles making waves today based on fan engagement and buzz.</div>
+  <section class="anime-grid">
+    <div class="anime-card">
+      <img src="https://i2.wp.com/aniwatch.lv/wp-content/uploads/2024/02/1708198697-1371-140799.jpg?resize=247,350" alt="Solo Leveling">
+      <div class="info"><h3>Solo Leveling</h3><div class="rating">⭐ 9.05</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://i3.wp.com/aniwatch.lv/wp-content/uploads/2024/02/1708086721-7225-135107.jpg?resize=247,350" alt="Mashle">
+      <div class="info"><h3>Mashle</h3><div class="rating">⭐ 8.12</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://i0.wp.com/aniwatch.lv/wp-content/uploads/2025/03/1743004477-1260-148782.jpg?resize=247,350" alt="Wind Breaker">
+      <div class="info"><h3>Wind Breaker</h3><div class="rating">⭐ 7.85</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://i0.wp.com/aniwatch.lv/wp-content/uploads/2024/10/1728145209-6658-144860.jpg?resize=247,350" alt="Blue Lock">
+      <div class="info"><h3>Blue Lock</h3><div class="rating">⭐ 8.47</div></div>
+    </div>
+  </section>
+
+  <div class="section-title">📈 Weekly Trending</div>
+  <div class="section-desc">Popular anime with strong weekly momentum and community interest.</div>
+  <section class="anime-grid">
+    <div class="anime-card">
+      <img src="https://cdn.myanimelist.net/images/anime/13/17405.jpg" alt="Naruto">
+      <div class="info"><h3>Naruto</h3><div class="rating">⭐ 8.28</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://cdn.myanimelist.net/images/anime/10/78745.jpg" alt="My Hero Academia">
+      <div class="info"><h3>My Hero Academia</h3><div class="rating">⭐ 8.41</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://i1.wp.com/aniwatch.lv/wp-content/uploads/2024/03/1711049711-1588-127108.jpg?resize=247,350" alt="One Punch Man">
+      <div class="info"><h3>One Punch Man</h3><div class="rating">⭐ 8.53</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://i2.wp.com/aniwatch.lv/wp-content/uploads/2024/02/1707857345-8944-138022.jpg?resize=247,350" alt="Jujutsu Kaisen">
+      <div class="info"><h3>Jujutsu Kaisen</h3><div class="rating">⭐ 8.70</div></div>
+    </div>
+  </section>
+
+  <div class="section-title">🏆 All Time Favorites</div>
+  <div class="section-desc">Legendary anime that have earned their place in fans’ hearts over the years.</div>
+  <section class="anime-grid">
+    <div class="anime-card">
+      <img src="https://cdn.myanimelist.net/images/anime/10/47347.jpg" alt="Attack on Titan">
+      <div class="info"><h3>Attack on Titan</h3><div class="rating">⭐ 8.52</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://cdn.myanimelist.net/images/anime/4/19644.jpg" alt="Death Note">
+      <div class="info"><h3>Death Note</h3><div class="rating">⭐ 8.63</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://cdn.myanimelist.net/images/anime/6/73245.jpg" alt="One Piece">
+      <div class="info"><h3>One Piece</h3><div class="rating">⭐ 8.54</div></div>
+    </div>
+    <div class="anime-card">
+      <img src="https://cdn.myanimelist.net/images/anime/1286/99889.jpg" alt="Demon Slayer">
+      <div class="info"><h3>Demon Slayer</h3><div class="rating">⭐ 8.66</div></div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Anime Everywhere. All rights reserved.
+  </footer>
+</body>
+</html>

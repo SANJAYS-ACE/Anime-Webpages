@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Genres – Anime Everywhere</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #1f1f1f;
+      padding: 15px 20px;
+      border-bottom: 1px solid #333;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 20px;
+    }
+
+    .home-button {
+      background-color: #e50914;
+      padding: 8px 10px;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    .home-button:hover {
+      background-color: #ff1a25;
+    }
+
+    .home-button img {
+      width: 20px;
+      filter: brightness(0) invert(1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 40px;
+    }
+
+    .logo span {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .intro {
+      max-width: 1200px;
+      margin: 40px auto 20px;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .intro h1 {
+      font-size: 2rem;
+      color: #e50914;
+      margin-bottom: 10px;
+    }
+
+    .intro p {
+      color: #ccc;
+      font-size: 1.05rem;
+    }
+
+    .genre-section {
+      max-width: 1200px;
+      margin: 30px auto 60px;
+      padding: 0 20px;
+    }
+
+    .genre-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 24px;
+    }
+
+    .genre-card {
+      background-color: #1f1f1f;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      height: 160px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding-top: 10px;
+    }
+
+    .genre-card img {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 8px;
+      filter: brightness(0) invert(1);
+    }
+
+    .genre-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 12px rgba(229, 9, 20, 0.5);
+      border: 2px solid #e50914;
+      color: #e50914;
+    }
+
+    .genre-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border-radius: 10px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      background: linear-gradient(to bottom right, rgba(229, 9, 20, 0.2), transparent);
+    }
+
+    .genre-card:hover::after {
+      opacity: 1;
+    }
+
+    footer {
+      background-color: #1f1f1f;
+      text-align: center;
+      padding: 16px;
+      color: #aaa;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 992px) {
+      .genre-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .genre-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .genre-card {
+        height: 140px;
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="home-button" href="index1.html" title="Home">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
+    </a>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/4322/4322991.png" alt="Logo">
+      <span>Anime Everywhere</span>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <section class="intro">
+    <h1>Explore by Genre</h1>
+    <p>Browse 15 of the most popular anime genres. Tap on one to dive in!</p>
+  </section>
+
+  <section class="genre-section">
+    <div class="genre-grid" id="genreGrid">
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/163/163812.png" alt="Action">Action</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/414/414927.png" alt="Adventure">Adventure</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Comedy">Comedy</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png" alt="Drama">Drama</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/194/194938.png" alt="Fantasy">Fantasy</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/219/219967.png" alt="Romance">Romance</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/3523/3523109.png" alt="Sci-Fi">Sci-Fi</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/2933/2933725.png" alt="Horror">Horror</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/194/194935.png" alt="Mystery">Mystery</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/747/747914.png" alt="Thriller">Thriller</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/2858/2858612.png" alt="Slice of Life">Slice of Life</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/2565/2565231.png" alt="Supernatural">Supernatural</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/1177/1177568.png" alt="Psychological">Psychological</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910764.png" alt="Mecha">Mecha</div>
+      <div class="genre-card"><img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Sports">Sports</div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  &copy; 2025 Anime Everywhere. All rights reserved.
+</footer>
+
+<script>
+  document.querySelectorAll('.genre-card').forEach(card => {
+    card.addEventListener('click', () => {
+      alert(`You selected: ${card.textContent.trim()}`);
+    });
+  });
+</script>
+
+</body>
+</html>
